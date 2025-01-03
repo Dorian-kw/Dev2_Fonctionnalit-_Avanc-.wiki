@@ -83,4 +83,5 @@ Le cycle **DevOps**, une méthodologie qui favorise la collaboration entre les �
 
 8. **Monitoring (Monitor)** Cette dernière étape consiste à collecter des retours d'expérience des utilisateurs sur la nouvelle version déployée. Ces retours sont ensuite intégrés dans un nouveau cycle DevOps, permettant d'ajouter des fonctionnalités ou d’apporter des ajustements en fonction des besoins des utilisateurs.
 
+### Conclusion
 Le cycle DevOps, résultat de la fusion des termes **Development** et **Operations**, s’articule autour de ces étapes : planification, développement, construction, tests, publication, déploiement, exploitation, et surveillance. Chacune contribue à accélérer la livraison des logiciels tout en assurant la stabilité, la fiabilité et la satisfaction des utilisateurs finaux.
