@@ -24,7 +24,7 @@ for square in generate_perfect_squares(1, 20):
 
 ***
 
-# PY2‐2 
+# PY2‐3 
 # Les lambdas
 ### Qu'est-ce qu'une lambda?
 Une fonction lambda, est une fonction anonyme définie à l'aide du mot-clé 'lambda'. Contrairement aux fonctions déclarées avec def, les lambdas sont généralement utilisées pour des opérations simples et ponctuelles. Elles sont souvent employées lorsqu'une fonction temporaire est nécessaire, et leur syntaxe concise les rend idéales pour des expressions courtes.
