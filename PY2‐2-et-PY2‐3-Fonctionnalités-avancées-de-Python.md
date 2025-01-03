@@ -11,7 +11,7 @@ Un générateur constitue une méthode de gestion efficace de vastes ensembles d
 
 Une approche plus sophistiquée dans l'utilisation des générateurs repose sur l'utilisation du mot-clé 'yield'. Ce mécanisme permet de créer des fonctions génératrices, indiquant au programme de renvoyer un élément à la fois. Par exemple, si l'objectif est de générer une liste de nombres multiples de 7, au lieu de conserver toute la liste en mémoire, une fonction génératrice peut être mise en œuvre pour produire les nombres un par un jusqu'à une limite déterminée. Cette méthode évite une surcharge inutile de la mémoire, car la fonction génératrice génère uniquement un nombre à la fois, éliminant ainsi la nécessité de stocker l'ensemble dans une liste potentiellement longue.
 
-Voici un exemple de code pour qui utilise yield pour créer des carrés parfait:
+Exemple de code qui utilise yield pour créer des carrés parfait:
 
 ```python
 def generate_perfect_squares(start, limit):
@@ -32,7 +32,7 @@ Une fonction lambda, est une fonction anonyme définie à l'aide du mot-clé 'la
 ### Syntaxe et utilisation
 La syntaxe de base d'une lambda est la suivante : lambda arguments : expression. Les lambdas peuvent prendre n'importe quel nombre d'arguments, mais l'expression doit être une seule. Elles sont souvent utilisées en conjonction avec des fonctions comme map(), filter(), et sorted() pour effectuer des opérations sur des collections de données de manière concise.
 
-Voici un exemple d'utilisation d'une lambda avec map() pour doubler chaque élément d'une liste :
+Exemple de code utilisant une lambda avec map() pour doubler chaque élément d'une liste :
 
 ```python
 numbers = [1, 2, 3, 4, 5]
