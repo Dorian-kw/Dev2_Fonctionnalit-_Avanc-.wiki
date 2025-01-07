@@ -5,12 +5,11 @@
 
 
 ### Qu'est ce qu'un générateur?
-Un générateur constitue une méthode de gestion efficace de vastes ensembles de données en programmation, en évitant un gaspillage inutile de mémoire. Lorsqu'un générateur est invoqué, il génère les éléments de manière séquentielle grâce à une logique interne, éliminant ainsi la nécessité de stocker intégralement les données en mémoire. Un exemple courant de générateur est l'utilisation de l'expression range(), qui produit graduellement des nombres selon des paramètres prédéfinis (début, pas, fin), permettant de créer une séquence étendue sans saturer la mémoire.
+Un générateur est une méthode efficace pour gérer de grands ensembles de données en programmation, en optimisant l'utilisation de la mémoire. Contrairement à une structure classique qui stocke toutes les données en mémoire, un générateur produit les éléments un par un, au fur et à mesure qu'ils sont demandés, en suivant une logique interne. Par exemple, la fonction range() est un générateur couramment utilisé. Elle génère une séquence de nombres selon des paramètres définis (début, pas, fin), sans charger toute la séquence en mémoire, ce qui la rend particulièrement adaptée pour traiter des séquences étendues.
 
 ### Qu'est ce que le yield?
 
-Une approche plus sophistiquée dans l'utilisation des générateurs repose sur l'utilisation du mot-clé 'yield'. Ce mécanisme permet de créer des fonctions génératrices, indiquant au programme de renvoyer un élément à la fois. Par exemple, si l'objectif est de générer une liste de nombres multiples de 7, au lieu de conserver toute la liste en mémoire, une fonction génératrice peut être mise en œuvre pour produire les nombres un par un jusqu'à une limite déterminée. Cette méthode évite une surcharge inutile de la mémoire, car la fonction génératrice génère uniquement un nombre à la fois, éliminant ainsi la nécessité de stocker l'ensemble dans une liste potentiellement longue.
-
+Une utilisation plus avancée des générateurs repose sur le mot-clé yield, qui permet de créer des fonctions génératrices. Ces fonctions renvoient un élément à la fois, plutôt que de retourner un ensemble complet. Par exemple, pour générer une série de multiples de 7, il est possible d’utiliser une fonction génératrice qui produit chaque multiple successivement jusqu’à une limite donnée. Cette approche évite de stocker l’ensemble des valeurs dans une liste, réduisant ainsi l’utilisation de la mémoire, puisque seul l’élément courant est conservé en mémoire à chaque étape.
 Exemple de code qui utilise yield pour créer des carrés parfait:
 
 ```python
@@ -27,10 +26,11 @@ for square in generate_perfect_squares(1, 20):
 # PY2‐3 
 # Les lambdas
 ### Qu'est-ce qu'une lambda?
-Une fonction lambda, est une fonction anonyme définie à l'aide du mot-clé 'lambda'. Contrairement aux fonctions déclarées avec def, les lambdas sont généralement utilisées pour des opérations simples et ponctuelles. Elles sont souvent employées lorsqu'une fonction temporaire est nécessaire, et leur syntaxe concise les rend idéales pour des expressions courtes.
+
+Une fonction lambda est une fonction anonyme définie avec le mot-clé lambda. Contrairement aux fonctions classiques créées avec def, les lambdas sont conçues pour des opérations simples et ponctuelles. Elles sont particulièrement utiles lorsque l'on a besoin d'une fonction temporaire, leur syntaxe compacte étant bien adaptée aux expressions courtes et directes.
 
 ### Syntaxe et utilisation
-La syntaxe de base d'une lambda est la suivante : lambda arguments : expression. Les lambdas peuvent prendre n'importe quel nombre d'arguments, mais l'expression doit être une seule. Elles sont souvent utilisées en conjonction avec des fonctions comme map(), filter(), et sorted() pour effectuer des opérations sur des collections de données de manière concise.
+La syntaxe d’une fonction lambda s’écrit ainsi : lambda arguments : expression. Une lambda peut accepter plusieurs arguments, mais elle se limite à une seule expression. Elles sont fréquemment utilisées avec des fonctions telles que map(), filter() et sorted(), permettant d’effectuer des opérations sur des collections de données de manière simple et concise.
 
 Exemple de code utilisant une lambda avec map() pour doubler chaque élément d'une liste :
 
